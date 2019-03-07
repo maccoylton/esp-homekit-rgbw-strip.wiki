@@ -6,7 +6,7 @@ This accessory firmware uses an over the air mechanism (OTA) to download and ins
 
 The OTA mechanism was created by HomeACessoryKid, I’ve included some quick start instructions below, but if you want to know how it works and see the source code it can be found here:- https://github.com/HomeACcessoryKid/ota
 
-## Installing pre-built firmware OTA**
+## Installing pre-built firmware OTA
 
 The simplest way to get up and running involves two stages:-
 
