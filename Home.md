@@ -1,7 +1,6 @@
 Welcome to the esp-homekit-rgbw-strip wiki!
 
-
-# **OTA Instructions**
+# OTA Instructions**
 
 This accessory firmware uses an over the air mechanism (OTA) to download and install pre-compiled firmware directly to your device from GitHb
 
@@ -31,10 +30,10 @@ When your device restarts, it will be operating as a Wifi access point, connect 
 
 select your WiFi by clicking on it
 enter your WiFi password
-enter the GitHub directory - maccoylton/eps-homekit-motion-sensor
+enter the GitHub directory - maccoylton/esp-homekit-rgbw-strip
 enter filename - main.bin.
 click the join button
-The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository github.com/maccoylton/homekit_wifi_thermostat. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.
+The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository github.com/maccoylton/esp-homekit-rgbw-strip. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.
 
 # Updating pre-built firmware OTA
 
