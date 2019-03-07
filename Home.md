@@ -1,6 +1,6 @@
 Welcome to the esp-homekit-rgbw-strip wiki!
 
-# OTA Instructions**
+# OTA Instructions
 
 This accessory firmware uses an over the air mechanism (OTA) to download and install pre-compiled firmware directly to your device from GitHb
 
