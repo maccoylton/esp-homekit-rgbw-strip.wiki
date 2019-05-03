@@ -22,7 +22,7 @@ blank_config.bin and rboot.bin from here:- https://github.com/SuperHouse/esp-ope
 
 You then need to erase and flash these three files to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
-esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm qio -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 otaboot.bin
+esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 otaboot.bin
 
 ### Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
