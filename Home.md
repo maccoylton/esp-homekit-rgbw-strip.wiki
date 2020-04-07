@@ -15,14 +15,13 @@ The simplest way to get up and running involves two stages:-
 
 ### Stage 1 - installing OTA firmware to your device
 
-To install the OTA firmware we need to download three pre-build files as follows:- 
-otaboot.bin file from here:- https://github.com/HomeACcessoryKid/ota/releases/
+To install the OTA firmware we need to download the following:- 
+bootloader.bin file from here:- https://github.com/maccoylton/esp-homekit-rgbw-strip/release
 
-blank_config.bin and rboot.bin from here:- https://github.com/SuperHouse/esp-open-rtos/tree/master/bootloader/firmware_prebuilt
 
 You then need to erase and flash these three files to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
-esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 otaboot.bin
+esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
 
 ### Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
