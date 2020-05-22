@@ -15,8 +15,9 @@ The simplest way to get up and running involves two stages:-
 
 ### Stage 1 - installing OTA firmware to your device
 
-To install the OTA firmware we need to download the following:- 
-bootloader.bin file from here:- https://github.com/maccoylton/esp-homekit-rgbw-strip/releases
+To install the OTA firmware we need to download the bootloader.bin file from here:- 
+
+https://github.com/maccoylton/esp-homekit-rgbw-strip/releases
 
 
 You then need to erase and flash these three files to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
