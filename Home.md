@@ -9,12 +9,14 @@ The OTA mechanism was created by HomeACessoryKid, I’ve included some quick sta
 https://github.com/HomeACcessoryKid/life-cycle-manager
 
 
+
 ## Installing pre-built firmware OTA
 
 The simplest way to get up and running involves two stages:-
 
 * Stage 1 - flashing the OTA firmware to your device
 * Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware form GitHub
+
 
 ### Stage 1 - installing OTA firmware to your device
 
@@ -37,6 +39,8 @@ enter the GitHub directory - maccoylton/esp-homekit-rgbw-strip
 enter filename - main.bin.
 click the join button
 The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository github.com/maccoylton/esp-homekit-rgbw-strip. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.
+
+
 
 ## Updating pre-built firmware OTA
 
