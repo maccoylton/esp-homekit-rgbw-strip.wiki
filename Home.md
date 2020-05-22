@@ -4,7 +4,10 @@ Welcome to the esp-homekit-rgbw-strip wiki!
 
 This accessory firmware uses an over the air mechanism (OTA) to download and install pre-compiled firmware directly to your device from GitHb
 
-The OTA mechanism was created by HomeACessoryKid, I’ve included some quick start instructions below, but if you want to know how it works and see the source code it can be found here:- https://github.com/HomeACcessoryKid/life-cycle-manager
+The OTA mechanism was created by HomeACessoryKid, I’ve included some quick start instructions below, but if you want to know how it works and see the source code it can be found here:- 
+
+https://github.com/HomeACcessoryKid/life-cycle-manager
+
 
 ## Installing pre-built firmware OTA
 
@@ -20,7 +23,7 @@ To install the OTA firmware we need to download the bootloader.bin file from her
 https://github.com/maccoylton/esp-homekit-rgbw-strip/releases
 
 
-You then need to erase and flash these three files to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
+You then need to erase and flash this file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
 esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
 
