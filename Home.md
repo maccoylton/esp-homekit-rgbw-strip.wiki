@@ -27,7 +27,9 @@ https://github.com/maccoylton/esp-homekit-rgbw-strip/releases
 
 You then need to erase and flash this file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
-esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial erase_flash esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
+`esptool.py -p /dev/cu.usbserial erase_flash `
+
+`esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin`
 
 ### Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
