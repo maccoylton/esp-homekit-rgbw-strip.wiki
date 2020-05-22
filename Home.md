@@ -38,6 +38,6 @@ enter filename - main.bin.
 click the join button
 The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository github.com/maccoylton/esp-homekit-rgbw-strip. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.
 
-# Updating pre-built firmware OTA
+## Updating pre-built firmware OTA
 
 To update your accessory firmware to the latest release, in the accessory you will see a firmwareupdate switch, set this to on and the latest version of the firmware will be automatically downloaded and flashed. The accessory will reboot once the flash has completed, if no updated flash is available, it will revert back to the current version already installed.
